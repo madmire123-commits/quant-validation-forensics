@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380">
+<rect width="960" height="380" fill="#0d1320" rx="10"/>
+<text x="24" y="34" fill="#e6edf7" font-family="Segoe UI, Arial" font-size="18" font-weight="700">The Jump-Process Stop-Slippage Mirage: Naive OHLC Backtest vs. Live Reality</text>
+<text x="24" y="56" fill="#8ea0c0" font-family="Segoe UI, Arial" font-size="12.5">Why assuming -1.0R stop fills on discontinuous jumps creates p=0.0 MCPT false positives and 200x backtest illusions.</text>
+<rect x="24" y="76" width="445" height="278" fill="#121a2d" stroke="#25314d" rx="8"/>
+<text x="42" y="102" fill="#e6edf7" font-family="Segoe UI, Arial" font-size="14" font-weight="700">Case A: BreakX 1800 (M15 Profit Factor)</text>
+<text x="42" y="132" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="12">Naive OHLC EA (-1R stop cap)</text>
+<rect x="42" y="140" width="266.9" height="24" fill="#38bdf8" rx="4"/>
+<text x="316.9" y="157" fill="#e6edf7" font-family="Consolas, monospace" font-size="12" font-weight="700">PF 1.42</text>
+<text x="42" y="179" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">p = 0.00 (Mirage!)</text>
+<text x="42" y="204" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="12">Pure Bar Returns (No Stop Trick)</text>
+<rect x="42" y="212" width="188.2" height="24" fill="#f59e0b" rx="4"/>
+<text x="238.2" y="229" fill="#e6edf7" font-family="Consolas, monospace" font-size="12" font-weight="700">PF 1.00</text>
+<text x="42" y="251" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">p = 0.80 (Zero Edge)</text>
+<text x="42" y="276" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="12">Live Demo Drift Watchdog</text>
+<rect x="42" y="284" width="176.9" height="24" fill="#ef4444" rx="4"/>
+<text x="226.9" y="301" fill="#e6edf7" font-family="Consolas, monospace" font-size="12" font-weight="700">PF 0.94</text>
+<text x="42" y="323" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">SL Slip = -2.89 pts</text>
+<rect x="490" y="76" width="446" height="278" fill="#121a2d" stroke="#25314d" rx="8"/>
+<text x="508" y="102" fill="#e6edf7" font-family="Segoe UI, Arial" font-size="14" font-weight="700">Case B: PainX 600 Post-Spike Engine ($100 Start)</text>
+<text x="508" y="132" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="12">Optimistic Spike Fill (0.5x gap)</text>
+<rect x="508" y="140" width="300.0" height="24" fill="#38bdf8" rx="4"/>
+<text x="816.0" y="157" fill="#e6edf7" font-family="Consolas, monospace" font-size="12" font-weight="700">$20,730.72</text>
+<text x="508" y="179" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">12M Hybrid Backtest (207.3x — fill-rule dependent)</text>
+<text x="508" y="204" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="12">Brutal 1.5x Spread + Bar-Extreme</text>
+<rect x="508" y="212" width="175.0" height="24" fill="#f59e0b" rx="4"/>
+<text x="691.0" y="229" fill="#e6edf7" font-family="Consolas, monospace" font-size="12" font-weight="700">$1,714.18</text>
+<text x="508" y="251" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">-91.7% return haircut from fill rule alone!</text>
+<text x="508" y="276" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="12">Live Forward Execution (Demo)</text>
+<rect x="508" y="284" width="42.0" height="24" fill="#a78bfa" rx="4"/>
+<text x="558.0" y="301" fill="#e6edf7" font-family="Consolas, monospace" font-size="12" font-weight="700">$111.96</text>
+<text x="508" y="323" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">Live Demo: $111.96 (+12.0%) — extreme &gt;25% intramonth swing</text>
+</svg>
