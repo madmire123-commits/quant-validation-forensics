@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 750" width="960" height="750">
+<rect width="960" height="750" fill="#0d1320" rx="10"/>
+<text x="24" y="34" fill="#e6edf7" font-family="Segoe UI, Arial" font-size="18" font-weight="700">Lo-MacKinlay Variance Ratio Audit (Top 22 of 41 Synthetic Indices, 35,000 M15 Bars Each)</text>
+<text x="24" y="56" fill="#8ea0c0" font-family="Segoe UI, Arial" font-size="12.5">32 of 41 symbols are pure noise (|z| &lt; 2.0); 0 of 41 survive Bonferroni multiple-testing correction (|z| &gt; 3.72 for 246 tests).</text>
+<line x1="175.0" y1="70" x2="175.0" y2="694" stroke="#1f2a44" stroke-width="1"/>
+<text x="175.0" y="712" text-anchor="middle" fill="#8ea0c0" font-family="Segoe UI, Arial" font-size="11">0.0σ</text>
+<line x1="344.0" y1="70" x2="344.0" y2="694" stroke="#1f2a44" stroke-width="1"/>
+<text x="344.0" y="712" text-anchor="middle" fill="#8ea0c0" font-family="Segoe UI, Arial" font-size="11">1.0σ</text>
+<line x1="513.1" y1="70" x2="513.1" y2="694" stroke="#1f2a44" stroke-width="1"/>
+<text x="513.1" y="712" text-anchor="middle" fill="#8ea0c0" font-family="Segoe UI, Arial" font-size="11">2.0σ</text>
+<line x1="682.1" y1="70" x2="682.1" y2="694" stroke="#1f2a44" stroke-width="1"/>
+<text x="682.1" y="712" text-anchor="middle" fill="#8ea0c0" font-family="Segoe UI, Arial" font-size="11">3.0σ</text>
+<line x1="851.2" y1="70" x2="851.2" y2="694" stroke="#1f2a44" stroke-width="1"/>
+<text x="851.2" y="712" text-anchor="middle" fill="#8ea0c0" font-family="Segoe UI, Arial" font-size="11">4.0σ</text>
+<line x1="506.3" y1="68" x2="506.3" y2="694" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="510.3" y="66" fill="#f59e0b" font-family="Segoe UI, Arial" font-size="11" font-weight="600">Naive 95% (1.96σ)</text>
+<line x1="803.9" y1="68" x2="803.9" y2="694" stroke="#ef4444" stroke-width="1.8" stroke-dasharray="6,3"/>
+<text x="797.9" y="66" text-anchor="end" fill="#ef4444" font-family="Segoe UI, Arial" font-size="11" font-weight="600">Bonferroni α=0.05 (3.72σ)</text>
+<text x="165" y="93" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">SwitchX 600</text>
+<rect x="175" y="80" width="561.2" height="18" fill="#f59e0b" rx="3"/>
+<text x="742.2" y="93" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">3.32σ</text>
+<text x="165" y="121" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">SFX Vol 40</text>
+<rect x="175" y="108" width="420.9" height="18" fill="#38bdf8" rx="3"/>
+<text x="601.9" y="121" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">2.49σ</text>
+<text x="165" y="149" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">TrendX 1200</text>
+<rect x="175" y="136" width="409.1" height="18" fill="#38bdf8" rx="3"/>
+<text x="590.1" y="149" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">2.42σ</text>
+<text x="165" y="177" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">SFX Vol 60</text>
+<rect x="175" y="164" width="388.8" height="18" fill="#38bdf8" rx="3"/>
+<text x="569.8" y="177" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">2.30σ</text>
+<text x="165" y="205" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">SwitchX 1200</text>
+<rect x="175" y="192" width="388.8" height="18" fill="#38bdf8" rx="3"/>
+<text x="569.8" y="205" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">2.30σ</text>
+<text x="165" y="233" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">GainX 400</text>
+<rect x="175" y="220" width="380.4" height="18" fill="#38bdf8" rx="3"/>
+<text x="561.4" y="233" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">2.25σ</text>
+<text x="165" y="261" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">SFX Vol 20</text>
+<rect x="175" y="248" width="366.8" height="18" fill="#38bdf8" rx="3"/>
+<text x="547.8" y="261" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">2.17σ</text>
+<text x="165" y="289" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">MAX PainX 2000</text>
+<rect x="175" y="276" width="358.4" height="18" fill="#38bdf8" rx="3"/>
+<text x="539.4" y="289" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">2.12σ</text>
+<text x="165" y="317" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">FX Vol 80</text>
+<rect x="175" y="304" width="343.2" height="18" fill="#38bdf8" rx="3"/>
+<text x="524.2" y="317" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">2.03σ</text>
+<text x="165" y="345" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">PainX 400</text>
+<rect x="175" y="332" width="307.7" height="18" fill="#475569" rx="3"/>
+<text x="488.7" y="345" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.82σ</text>
+<text x="165" y="373" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">FX Vol 99</text>
+<rect x="175" y="360" width="285.7" height="18" fill="#475569" rx="3"/>
+<text x="466.7" y="373" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.69σ</text>
+<text x="165" y="401" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">FlipX 1</text>
+<rect x="175" y="388" width="285.7" height="18" fill="#475569" rx="3"/>
+<text x="466.7" y="401" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.69σ</text>
+<text x="165" y="429" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">PlusX 1</text>
+<rect x="175" y="416" width="267.1" height="18" fill="#475569" rx="3"/>
+<text x="448.1" y="429" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.58σ</text>
+<text x="165" y="457" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">SwitchX 1800</text>
+<rect x="175" y="444" width="262.0" height="18" fill="#475569" rx="3"/>
+<text x="443.0" y="457" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.55σ</text>
+<text x="165" y="485" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">TrendX 600</text>
+<rect x="175" y="472" width="257.0" height="18" fill="#475569" rx="3"/>
+<text x="438.0" y="485" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.52σ</text>
+<text x="165" y="513" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">GainX 1200</text>
+<rect x="175" y="500" width="240.0" height="18" fill="#475569" rx="3"/>
+<text x="421.0" y="513" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.42σ</text>
+<text x="165" y="541" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">PainX 600</text>
+<rect x="175" y="528" width="238.4" height="18" fill="#475569" rx="3"/>
+<text x="419.4" y="541" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.41σ</text>
+<text x="165" y="569" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">GainX 800</text>
+<rect x="175" y="556" width="229.9" height="18" fill="#475569" rx="3"/>
+<text x="410.9" y="569" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.36σ</text>
+<text x="165" y="597" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">BreakX 600</text>
+<rect x="175" y="584" width="223.1" height="18" fill="#475569" rx="3"/>
+<text x="404.1" y="597" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.32σ</text>
+<text x="165" y="625" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">MAX PainX 1000</text>
+<rect x="175" y="612" width="223.1" height="18" fill="#475569" rx="3"/>
+<text x="404.1" y="625" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.32σ</text>
+<text x="165" y="653" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">SFX Vol 99</text>
+<rect x="175" y="640" width="223.1" height="18" fill="#475569" rx="3"/>
+<text x="404.1" y="653" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.32σ</text>
+<text x="165" y="681" text-anchor="end" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">FlipX 4</text>
+<rect x="175" y="668" width="218.1" height="18" fill="#475569" rx="3"/>
+<text x="399.1" y="681" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11.5">1.29σ</text>
+<text x="530.0" y="736" text-anchor="middle" fill="#8ea0c0" font-family="Segoe UI, Arial" font-size="12">Max Absolute Variance-Ratio / AC1 z-Statistic Across Lags (1, 2, 4, 8, 16, 32)</text>
+</svg>
